@@ -99,7 +99,7 @@ httplib2==0.32.0
     #   google-auth-httplib2
 httpx==0.28.1
     # via langsmith
-idna==3.7
+idna==3.15
     # via
     #   anyio
     #   httpx
